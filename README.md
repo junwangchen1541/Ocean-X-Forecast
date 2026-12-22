@@ -2,7 +2,7 @@
 
 **全球海表温度预测基准 · Global sea surface temperature forecasting**
 
-[交互榜单](docs/index.html) · [验证结果](docs/val.md) · [冻结测试结果](docs/test.md) · [评分协议](docs/protocol.md) · [English](docs/english.md)
+[在线交互榜单](https://junwangchen1541.github.io/Ocean-X-Forecast/) · [验证结果](docs/val.md) · [冻结测试结果](docs/test.md) · [评分协议](docs/protocol.md) · [English](docs/english.md)
 
 给定过去 28 天的全球海表温度（SST），预测未来 30 天。这里收录 21 个基线在同一份 OISST v2.1 数据上的结果，覆盖统计方法、神经网络、深度集成和扩散模型。只安装 NumPy 就能从逐日起报统计重算全部 252 行汇总成绩。
 
@@ -14,7 +14,7 @@
 
 | 想做什么 | 入口 |
 |---|---|
-| 切换数据分区、时效和指标，对照最多四条曲线 | 下载 [单文件交互榜](docs/index.html) 后用浏览器打开，可离线使用 |
+| 切换数据分区、时效和指标，对照最多四条曲线 | [在线使用](https://junwangchen1541.github.io/Ocean-X-Forecast/) · 下载 [HTML 文件](docs/index.html) 后也可离线打开 |
 | 查看五个时效的完整排名 | [验证集](docs/val.md) · [冻结测试集](docs/test.md) |
 | 下载逐时效成绩 | [分模型汇总](results/scores.csv) · [逐种子明细](results/runs.csv) · [逐日起报统计](results/daily/) |
 | 查看训练过程、最佳步和停止步 | [训练曲线](assets/training.png) · [2,243 条监控记录](results/curves.csv) · [权重校验值](results/training.csv) |

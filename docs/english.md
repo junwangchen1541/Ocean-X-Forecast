@@ -1,6 +1,6 @@
 # Ocean-X-Forecast
 
-[中文主页](../README.md) · [Validation](val.md) · [Frozen test](test.md) · [Scoring protocol](protocol.md) · [Implementation notes](../THIRD_PARTY.md)
+[中文主页](../README.md) · [Interactive explorer](https://junwangchen1541.github.io/Ocean-X-Forecast/) · [Validation](val.md) · [Frozen test](test.md) · [Scoring protocol](protocol.md) · [Implementation notes](../THIRD_PARTY.md)
 
 Compare 21 statistical, deterministic and probabilistic methods on global daily sea surface temperature. The benchmark uses 28 days of observations and forecasts up to 30 days ahead. The five verification leads are 1, 3, 7, 14 and 30 days. Each partition has 49 scored forecasts, including separate runs for each of 14 trainable models with seeds 41, 73 and 101.
 
