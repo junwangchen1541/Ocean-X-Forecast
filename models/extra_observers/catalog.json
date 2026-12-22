@@ -1,0 +1,8 @@
+{
+  "convlstm": "ConvLSTM",
+  "fno": "FNO-2D",
+  "simvp": "SimVP (gSTA)",
+  "tau": "TAU",
+  "predrnnv2": "PredRNNv2",
+  "earthformer": "Earthformer"
+}

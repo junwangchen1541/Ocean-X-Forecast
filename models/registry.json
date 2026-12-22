@@ -1,0 +1,184 @@
+{
+  "climatology": {
+    "label": "Climatology",
+    "family": "statistical",
+    "members": 1,
+    "seeds": []
+  },
+  "anomaly_persistence": {
+    "label": "Anomaly persistence",
+    "family": "statistical",
+    "members": 1,
+    "seeds": []
+  },
+  "damped": {
+    "label": "Damped anomaly persistence",
+    "family": "statistical",
+    "members": 1,
+    "seeds": []
+  },
+  "trend": {
+    "label": "Trend-adjusted climatology",
+    "family": "statistical",
+    "members": 1,
+    "seeds": []
+  },
+  "clim24": {
+    "label": "Climatological ensemble",
+    "family": "statistical",
+    "members": 24,
+    "seeds": []
+  },
+  "lim": {
+    "label": "EOF-LIM",
+    "family": "statistical",
+    "members": 1,
+    "seeds": []
+  },
+  "unet3d": {
+    "label": "3D U-Net",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "ffno": {
+    "label": "FFNO",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "sstode": {
+    "label": "SSTODE",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "neuralom": {
+    "label": "NeuralOM",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "convlstm": {
+    "label": "ConvLSTM",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "fno": {
+    "label": "FNO-2D",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "simvp": {
+    "label": "SimVP (gSTA)",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "tau": {
+    "label": "TAU",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "predrnnv2": {
+    "label": "PredRNNv2",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "earthformer": {
+    "label": "Earthformer",
+    "family": "neural",
+    "members": 1,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "deep": {
+    "label": "Deep ensemble (FFNO)",
+    "family": "ensemble",
+    "members": 3,
+    "seeds": []
+  },
+  "ddpm": {
+    "label": "Conditional field DDPM",
+    "family": "diffusion",
+    "members": 24,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "latent": {
+    "label": "Latent diffusion",
+    "family": "diffusion",
+    "members": 24,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "dyffusion": {
+    "label": "DYffusion (SST adaptation)",
+    "family": "diffusion",
+    "members": 24,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  },
+  "residual": {
+    "label": "GenCast-style residual diffusion",
+    "family": "diffusion",
+    "members": 24,
+    "seeds": [
+      41,
+      73,
+      101
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "batch": 8,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "ema": 0.01,
+  "clip": 1.0,
+  "warmup": 300,
+  "interval": 300,
+  "lr_patience": 3,
+  "lr_factor": 0.35,
+  "patience": 9,
+  "min_steps": 3600,
+  "min_delta": 0.0001,
+  "check_stride": 13,
+  "lead_scale": [
+    0.17,
+    0.3,
+    0.45,
+    0.55,
+    0.66
+  ],
+  "val_count": 1770
+}

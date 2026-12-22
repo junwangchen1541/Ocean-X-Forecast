@@ -1,0 +1,11 @@
+{
+  "damped": "Damped anomaly persistence",
+  "trend": "Trend-adjusted climatology",
+  "clim24": "Climatological ensemble",
+  "lim": "EOF-LIM",
+  "deep": "Deep ensemble (FFNO)",
+  "ddpm": "Conditional field DDPM",
+  "latent": "Latent diffusion",
+  "dyffusion": "DYffusion (SST adaptation)",
+  "residual": "GenCast-style residual diffusion"
+}
